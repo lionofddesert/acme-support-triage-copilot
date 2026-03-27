@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data
+    environment:
+      - ARTIFACTS_DIR=/app/artifacts
+      - DATA_DIR=/app/data
+      - CHROMA_PERSIST_DIR=/app/artifacts/chroma_db

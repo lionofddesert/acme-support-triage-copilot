@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acmedesk-copilot"
+version = "0.1.0"
+description = "AcmeDesk Support Triage + Resolution Copilot"
+requires-python = ">=3.10"
+dependencies = [
+    "scikit-learn>=1.4,<2",
+    "matplotlib>=3.7,<4",
+    "pandas>=2.1,<3",
+    "joblib>=1.3,<2",
+    "fastapi>=0.110,<1",
+    "uvicorn[standard]>=0.27,<1",
+    "chromadb>=0.5,<1",
+    "openai>=1.12,<2",
+    "pydantic-settings>=2.1,<3",
+    "httpx>=0.27,<1",
+    "numpy>=1.26,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<9",
+    "pytest-asyncio>=0.23,<1",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
