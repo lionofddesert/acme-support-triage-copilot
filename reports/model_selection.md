@@ -2,7 +2,7 @@
 
 ## Summary
 
-We evaluated two classifiers for the priority triage task. LinearSVC achieved slightly higher raw classification metrics, but LogisticRegression was selected for production due to its native probability output — a hard architectural requirement for the confidence-based routing that drives the RAG pipeline.
+I evaluated two classifiers for the priority triage task. LinearSVC achieved slightly higher raw classification metrics, but LogisticRegression was selected for production due to its native probability output — a hard architectural requirement for the confidence-based routing that drives the RAG pipeline.
 
 ---
 
@@ -34,7 +34,7 @@ LinearSVC outperforms LogisticRegression on priority macro F1 (+0.03) and P2 rec
 
 ---
 
-## Why We Chose LogisticRegression
+## Why I Chose LogisticRegression
 
 ### 1. Native Calibrated Probabilities
 
