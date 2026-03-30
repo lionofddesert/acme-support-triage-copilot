@@ -1,0 +1,327 @@
+{
+  "category": {
+    "macro_f1": 1.0,
+    "per_class": {
+      "Account & Subscription": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Authentication & Access": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Billing & Payments": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Bugs & Errors": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Data Export & Reporting": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Feature Request": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Integrations & API": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Performance & Reliability": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "Security & Compliance": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Account & Subscription",
+        "Authentication & Access",
+        "Billing & Payments",
+        "Bugs & Errors",
+        "Data Export & Reporting",
+        "Feature Request",
+        "Integrations & API",
+        "Performance & Reliability",
+        "Security & Compliance"
+      ],
+      "matrix": [
+        [
+          34,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          34,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          33,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          34,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          29
+        ]
+      ]
+    }
+  },
+  "priority": {
+    "macro_f1": 0.7698,
+    "weighted_f1": 0.6955,
+    "weighted_recall": 0.6964,
+    "per_class": {
+      "P0": {
+        "precision": 0.9583,
+        "recall": 1.0,
+        "f1-score": 0.9787
+      },
+      "P1": {
+        "precision": 0.6306,
+        "recall": 0.614,
+        "f1-score": 0.6222
+      },
+      "P2": {
+        "precision": 0.7034,
+        "recall": 0.7133,
+        "f1-score": 0.7083
+      }
+    },
+    "recall_per_class": {
+      "P0": 1.0,
+      "P1": 0.614,
+      "P2": 0.7133
+    },
+    "confusion_matrix": {
+      "labels": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "matrix": [
+        [
+          23,
+          0,
+          0
+        ],
+        [
+          1,
+          70,
+          43
+        ],
+        [
+          0,
+          41,
+          102
+        ]
+      ]
+    }
+  },
+  "error_analysis": {
+    "total_category_errors": 0,
+    "total_priority_errors": 85,
+    "error_flow": {
+      "P1\u2192P0": 1,
+      "P1\u2192P2": 43,
+      "P2\u2192P1": 41
+    },
+    "errors_by_category": {
+      "Security & Compliance": 8,
+      "Bugs & Errors": 16,
+      "Data Export & Reporting": 16,
+      "Authentication & Access": 13,
+      "Billing & Payments": 7,
+      "Performance & Reliability": 3,
+      "Account & Subscription": 16,
+      "Integrations & API": 6
+    },
+    "narrative": [
+      "The priority model misclassified 85 of 280 tickets (30.4% error rate).",
+      "The most common error is P1\u2192P2 (43 cases), indicating the model struggles to distinguish between these priority levels.",
+      "P1\u2194P2 confusion accounts for 84 of 85 errors (99%). This is expected: both P1 and P2 cover non-critical issues, and the distinction (high-impact vs normal) often relies on context (e.g. how many users are affected) that is not always explicit in the ticket text.",
+      "P0 (critical) tickets are never misclassified as lower priority \u2014 the model correctly identifies all critical outages and security incidents. This is the most important safety property.",
+      "By category, 'Bugs & Errors', 'Data Export & Reporting', 'Account & Subscription' are tied for the most priority errors (16 cases each). These categories contain tickets whose text often lacks clear signals to distinguish P1 from P2.",
+      "The model tends to over-escalate P2 tickets to P1 when the text contains words associated with urgency (e.g. 'locked', 'slow', 'invoice'). Examples: ['Account locked after failed attempts', 'Invoice shows incorrect VAT for May', 'App is very slow today']",
+      "The model under-escalates some P1 tickets to P2 when the text reads like a routine request despite having higher impact. Examples: ['Filter settings not saving', 'How to download audit logs?', 'Mobile app crashes on launch']"
+    ],
+    "sample_misclassifications": [
+      {
+        "ticket_id": "T00001",
+        "subject": "Requesting SOC 2 report",
+        "body": "Can you confirm encryption at rest and in transit? Any details on key management?",
+        "category_label": "Security & Compliance",
+        "priority_label": "P1",
+        "predicted": "P0"
+      },
+      {
+        "ticket_id": "T00002",
+        "subject": "Filter settings not saving",
+        "body": "When opening the ticket view, the UI crashes with error 'Token expired'. Browser: Safari 17.",
+        "category_label": "Bugs & Errors",
+        "priority_label": "P1",
+        "predicted": "P2"
+      },
+      {
+        "ticket_id": "T00004",
+        "subject": "How to download audit logs?",
+        "body": "How do we download audit logs for the last 90 days for compliance?",
+        "category_label": "Data Export & Reporting",
+        "priority_label": "P1",
+        "predicted": "P2"
+      },
+      {
+        "ticket_id": "T00011",
+        "subject": "Account locked after failed attempts",
+        "body": "Password reset emails are not arriving for admin@acme.com. We checked spam. Could you resend or advise?",
+        "category_label": "Authentication & Access",
+        "priority_label": "P2",
+        "predicted": "P1"
+      },
+      {
+        "ticket_id": "T00017",
+        "subject": "Invoice shows incorrect VAT for May",
+        "body": "Can you send a copy of invoice INV831059 to ops@acme.com?",
+        "category_label": "Billing & Payments",
+        "priority_label": "P2",
+        "predicted": "P1"
+      },
+      {
+        "ticket_id": "T00022",
+        "subject": "App is very slow today",
+        "body": "Search is timing out for queries like 'API token scope'. We have about 80000 tickets.",
+        "category_label": "Performance & Reliability",
+        "priority_label": "P2",
+        "predicted": "P1"
+      },
+      {
+        "ticket_id": "T00026",
+        "subject": "Need scheduled exports to S3",
+        "body": "Export runs for ~10 minutes and then times out. Dataset size is about 2000 rows.",
+        "category_label": "Data Export & Reporting",
+        "priority_label": "P2",
+        "predicted": "P1"
+      },
+      {
+        "ticket_id": "T00030",
+        "subject": "Can you send an invoice copy?",
+        "body": "We'd like a refund for we cancelled but were charged. The invoice number is INV749641.",
+        "category_label": "Billing & Payments",
+        "priority_label": "P2",
+        "predicted": "P1"
+      },
+      {
+        "ticket_id": "T00031",
+        "subject": "Change billing email for account",
+        "body": "We want to upgrade from Enterprise to Enterprise. How is proration handled?",
+        "category_label": "Account & Subscription",
+        "priority_label": "P2",
+        "predicted": "P1"
+      },
+      {
+        "ticket_id": "T00033",
+        "subject": "Mobile app crashes on launch",
+        "body": "When opening the ticket view, the UI crashes with error 'Signature mismatch'. Browser: Firefox 122.",
+        "category_label": "Bugs & Errors",
+        "priority_label": "P1",
+        "predicted": "P2"
+      }
+    ]
+  }
+}

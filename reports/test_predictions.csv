@@ -1,0 +1,101 @@
+ticket_id,predicted_category,predicted_priority,category_confidence,priority_confidence
+T00001,Billing & Payments,P1,0.6621,0.6749
+T00002,Bugs & Errors,P1,0.3548,0.4932
+T00003,Feature Request,P2,0.6662,0.7934
+T00004,Bugs & Errors,P2,0.657,0.6434
+T00005,Billing & Payments,P1,0.597,0.5395
+T00006,Performance & Reliability,P0,0.7065,0.9065
+T00007,Authentication & Access,P2,0.6125,0.5986
+T00008,Billing & Payments,P2,0.6451,0.5202
+T00009,Authentication & Access,P2,0.5996,0.5628
+T00010,Billing & Payments,P1,0.6184,0.6513
+T00011,Billing & Payments,P1,0.6104,0.7476
+T00012,Performance & Reliability,P0,0.5996,0.4057
+T00013,Feature Request,P2,0.7441,0.8237
+T00014,Authentication & Access,P2,0.6751,0.5248
+T00015,Authentication & Access,P2,0.7418,0.6007
+T00016,Feature Request,P2,0.7206,0.808
+T00017,Security & Compliance,P1,0.7083,0.4205
+T00018,Authentication & Access,P2,0.4459,0.5198
+T00019,Performance & Reliability,P2,0.5084,0.3692
+T00020,Billing & Payments,P1,0.6863,0.7199
+T00021,Authentication & Access,P1,0.589,0.6459
+T00022,Integrations & API,P1,0.5056,0.5058
+T00023,Billing & Payments,P1,0.7017,0.7847
+T00024,Billing & Payments,P1,0.6889,0.7011
+T00025,Bugs & Errors,P2,0.5967,0.6555
+T00026,Data Export & Reporting,P2,0.4656,0.4999
+T00027,Security & Compliance,P2,0.5227,0.5244
+T00028,Feature Request,P2,0.7441,0.8237
+T00029,Authentication & Access,P2,0.6117,0.6068
+T00030,Feature Request,P2,0.4944,0.7206
+T00031,Bugs & Errors,P1,0.727,0.4969
+T00032,Integrations & API,P1,0.7094,0.7997
+T00033,Feature Request,P2,0.6371,0.7816
+T00034,Account & Subscription,P2,0.5693,0.7246
+T00035,Data Export & Reporting,P2,0.7088,0.6558
+T00036,Bugs & Errors,P2,0.6105,0.6657
+T00037,Bugs & Errors,P1,0.6107,0.539
+T00038,Data Export & Reporting,P2,0.6199,0.5157
+T00039,Authentication & Access,P2,0.65,0.6118
+T00040,Bugs & Errors,P2,0.5401,0.5022
+T00041,Performance & Reliability,P1,0.7159,0.6022
+T00042,Bugs & Errors,P2,0.5092,0.4638
+T00043,Feature Request,P2,0.6503,0.793
+T00044,Data Export & Reporting,P2,0.4656,0.4999
+T00045,Performance & Reliability,P1,0.5983,0.637
+T00046,Security & Compliance,P1,0.6057,0.43
+T00047,Security & Compliance,P0,0.6235,0.7971
+T00048,Account & Subscription,P2,0.6311,0.6111
+T00049,Authentication & Access,P1,0.472,0.4993
+T00050,Performance & Reliability,P0,0.6612,0.8499
+T00051,Integrations & API,P1,0.5715,0.6357
+T00052,Authentication & Access,P2,0.5838,0.6262
+T00053,Data Export & Reporting,P2,0.757,0.6451
+T00054,Feature Request,P2,0.6205,0.7739
+T00055,Security & Compliance,P0,0.5835,0.7514
+T00056,Feature Request,P2,0.655,0.7882
+T00057,Billing & Payments,P1,0.6443,0.83
+T00058,Bugs & Errors,P2,0.51,0.6824
+T00059,Account & Subscription,P2,0.6616,0.6201
+T00060,Authentication & Access,P2,0.6983,0.5459
+T00061,Authentication & Access,P2,0.7413,0.5289
+T00062,Performance & Reliability,P1,0.5388,0.6706
+T00063,Integrations & API,P1,0.641,0.5562
+T00064,Data Export & Reporting,P2,0.6405,0.6247
+T00065,Integrations & API,P1,0.5056,0.5058
+T00066,Account & Subscription,P2,0.5141,0.64
+T00067,Security & Compliance,P1,0.7312,0.5505
+T00068,Integrations & API,P1,0.6093,0.6342
+T00069,Authentication & Access,P2,0.6751,0.5248
+T00070,Billing & Payments,P1,0.7393,0.7987
+T00071,Performance & Reliability,P1,0.7467,0.6695
+T00072,Feature Request,P2,0.655,0.7882
+T00073,Bugs & Errors,P2,0.5059,0.6823
+T00074,Integrations & API,P1,0.6839,0.4982
+T00075,Authentication & Access,P2,0.7418,0.6007
+T00076,Integrations & API,P1,0.7094,0.7997
+T00077,Bugs & Errors,P1,0.7147,0.5024
+T00078,Data Export & Reporting,P2,0.7406,0.6946
+T00079,Integrations & API,P1,0.681,0.626
+T00080,Bugs & Errors,P2,0.6269,0.5353
+T00081,Feature Request,P2,0.676,0.7984
+T00082,Integrations & API,P1,0.5715,0.6357
+T00083,Security & Compliance,P0,0.7086,0.7411
+T00084,Bugs & Errors,P1,0.6895,0.5511
+T00085,Data Export & Reporting,P1,0.4755,0.4989
+T00086,Feature Request,P2,0.6705,0.7946
+T00087,Data Export & Reporting,P1,0.5459,0.5686
+T00088,Performance & Reliability,P1,0.6523,0.7313
+T00089,Account & Subscription,P2,0.7845,0.675
+T00090,Billing & Payments,P1,0.7368,0.7365
+T00091,Data Export & Reporting,P2,0.7131,0.6772
+T00092,Performance & Reliability,P0,0.5622,0.4814
+T00093,Performance & Reliability,P1,0.6026,0.663
+T00094,Account & Subscription,P2,0.563,0.607
+T00095,Authentication & Access,P2,0.4899,0.608
+T00096,Feature Request,P2,0.629,0.7848
+T00097,Bugs & Errors,P1,0.6517,0.5005
+T00098,Authentication & Access,P2,0.472,0.4971
+T00099,Feature Request,P2,0.6205,0.7739
+T00100,Feature Request,P2,0.5994,0.771
